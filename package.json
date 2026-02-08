@@ -1,0 +1,28 @@
+{
+  "name": "cloudworker-cli",
+  "version": "0.1.0",
+  "description": "Advanced CLI tool for Cloudflare Workers and Wrangler configuration",
+  "main": "frontend/cli.js",
+  "type": "module",
+  "scripts": {
+    "start": "node frontend/cli.js",
+    "test": "node --test",
+    "lint": "eslint .",
+    "prepare": "husky install"
+  },
+  "keywords": ["cloudflare", "workers", "wrangler", "cli"],
+  "author": "Andy Pineda",
+  "license": "MIT",
+  "dependencies": {
+    "command-line-args": "^5.2.1",
+    "esbuild": "^0.20.0",
+    "miniflare": "^3.0.0",
+    "workerd": "^1.20240209.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.5",
+    "eslint": "^8.56.0",
+    "husky": "^9.0.6",
+    "typescript": "^5.3.3"
+  }
+}
